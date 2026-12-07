@@ -20,7 +20,7 @@ redirect_from:
 
 # 👴 About Me
 
-I am currently a second-year Ph.D. student at Fudan University. My research interest mainly includes **Computer Vision**, **AI Agent**, **Reinforcement Learning**, **Diffusion**. [My CV](https://yjyddq.github.io/files/resume.pdf) 📄
+I am currently a second-year Ph.D. student at Fudan University. My research interest mainly includes **AI Agent**, **Reinforcement Learning**, **Diffusion**, **Computer Vision**. [My CV](https://yjyddq.github.io/files/resume.pdf) 📄
 
 **Email** 📧: <u>yangjingyi946@gmail.com</u> or <u>yangjingyi@mail.ustc.edu.cn</u> or <u>jingyiyang25@m.fudan.edu.cn</u>
 
@@ -54,22 +54,15 @@ I am currently a second-year Ph.D. student at Fudan University. My research inte
 
 <h1 id='research-topics'>📝 Research Topics</h1>
 
-#### Diffusion Large Language Model & Reinforcement Learning
+#### Post-Training
 - <span style="background-color: #003366; color: white; padding: 1px 4px; font-size: 12px;">``Tech Report``</span> [LLaDA2.2: Enabling Agentic Diffusion Language Models via Levenshtein Editing](https://github.com/inclusionAI/LLaDA2.X/blob/main/LLaDA2_2_tech_report.pdf). AntGroup
-
-- <span style="background-color: #003366; color: white; padding: 1px 4px; font-size: 12px;">``ArXiv``</span> [ρ-𝙴𝙾𝚂: Training-free Bidirectional Variable-Length Control for Masked Diffusion LLMs](https://arxiv.org/pdf/2601.22527). **Jingyi Yang**, Yuxian Jiang, Jing Shao<sup>†</sup>
 
 - <span style="background-color: #003366; color: white; padding: 1px 4px; font-size: 12px;">``COLM 2026``</span> [DARE: Diffusion Large Language Models Alignment and Reinforcement Executor](https://arxiv.org/pdf/2604.04215) --- *an efficient rl training framework for diffusion large language models (<span style="color:red;">based on verl</span>) integrated various dLLM-tailored rl algorithms*. **Jingyi Yang**<sup>*</sup> <sup>‡</sup>, Yuxian Jiang<sup>*</sup>, Xuhao Hu<sup>*</sup>, Jing Shao<sup>†</sup>
 
-
-- <span style="background-color: #003366; color: white; padding: 1px 4px; font-size: 12px;">``ArXiv``</span> [Taming Masked Diffusion Language Models via Consistency Trajectory Reinforcement Learning with Fewer Decoding Step](https://arxiv.org/pdf/2509.23924). **Jingyi Yang**, Guanxu Chen, Xuhao Hu, Jing Shao<sup>†</sup>
-
-
-#### Large Reasoning Model & Reinforcement Learning
 - <span style="background-color: #003366; color: white; padding: 1px 4px; font-size: 12px;">``ICLR 2026``</span> [Conditional Advantage Estimation for Reinforcement Learning in Large Reasoning Models](https://arxiv.org/pdf/2509.23962). Guanxu Chen, Yafu Li, Yuxian Jiang, Chen Qian, Qihan Ren, **Jingyi Yang**, Yu Cheng, Dongrui Liu, Jing Shao<sup>†</sup>
 
 
-#### AI Agents & Computer-Use Agent & Self-Evolving Agent
+#### General Agents & Computer-Use Agent & Self-Evolving Agent
 - <span style="background-color: #003366; color: white; padding: 1px 4px; font-size: 12px;">``NeurIPS 2026``</span> [ToolCUA: Towards Optimal GUI-Tool Path Orchestration for Computer Use Agents](https://arxiv.org/pdf/2605.12481). Xuhao Hu<sup>*</sup>, Xi Zhang<sup>*</sup>, Haiyang Xu<sup>†</sup>, Kyle Qiao1, Jingyi Yang, Xuanjing Huang, Jing Shao, Ming Yan<sup>†</sup>, Jieping Ye
 
 - <span style="background-color: #003366; color: white; padding: 1px 4px; font-size: 12px;">``ArXiv``</span> [WildClawBench: Hard, practical, end-to-end evaluation for AI agents — in the wild](https://arxiv.org/pdf/2605.10912). Shuangrui Ding<sup>‡</sup>, Xuanlang Dai<sup>*</sup>, Long Xing<sup>*</sup>, Shengyuan Ding, Ziyu Liu, **Jingyi Yang**, Penghui Yang, Zhixiong Zhang, Xilin Wei, Yubo Ma, Haodong Duan, Jing Shao, Jiaqi Wang, Dahua Lin, Kai Chen, Yuhang Zang<sup>†</sup>
@@ -78,14 +71,23 @@ I am currently a second-year Ph.D. student at Fudan University. My research inte
 
 - <span style="background-color: #003366; color: white; padding: 1px 4px; font-size: 12px;">``ICLR 2026``</span> [Your Agent May Misevolve: Emergent Risks in Self-evolving LLM Agents](https://arxiv.org/pdf/2509.26354). Shuai Shao, Qihan Ren, Chen Qian, Boyi Wei, Dadi Guo, **Jingyi Yang**, Xinhao Song, Linfeng Zhang, Weinan Zhang, Dongrui Liu, Jing Shao<sup>†</sup>
 
+- <span style="background-color: #003366; color: white; padding: 1px 4px; font-size: 12px;">``ArXiv``</span> [µ-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents](https://arxiv.org/pdf/2611.34920). Qihao Lin, Guanxu Chen, Shuhang Zheng, Xiaoya Lu, **Jingyi Yang**, Terumi Chiba, Wenyi Yu, Chao Zhang, Zhuan Shi, Jing Shao<sup>†</sup>
 
-#### Video Understanding
+
+#### Diffusion Large Language Model
+- <span style="background-color: #003366; color: white; padding: 1px 4px; font-size: 12px;">``ArXiv``</span> [ρ-𝙴𝙾𝚂: Training-free Bidirectional Variable-Length Control for Masked Diffusion LLMs](https://arxiv.org/pdf/2601.22527). **Jingyi Yang**, Yuxian Jiang, Jing Shao<sup>†</sup>
+
+- <span style="background-color: #003366; color: white; padding: 1px 4px; font-size: 12px;">``ArXiv``</span> [Taming Masked Diffusion Language Models via Consistency Trajectory Reinforcement Learning with Fewer Decoding Step](https://arxiv.org/pdf/2509.23924). **Jingyi Yang**, Guanxu Chen, Xuhao Hu, Jing Shao<sup>†</sup>
+
+
+#### Computer Vision & Face & Video
+- <span style="background-color: #003366; color: white; padding: 1px 4px; font-size: 12px;">``EMNLP 2026``</span> [When Does Visual Generation Help Visual Understanding in Unified Multimodal Models?](https://aclanthology.org/2026.emnlp-main.383.pdf). Yubo Zhu<sup>*</sup>, Zhehan Kan<sup>*</sup>, **Jingyi Yang**<sup>*</sup>, Miaolin Chen, Jinbo Xing, Kai Zhu<sup>†</sup>, Zijian Wang, Sheng Zhong, Wei Tong
+
 - <span style="background-color: #003366; color: white; padding: 1px 4px; font-size: 12px;">``ICLR 2025``</span> [Kronecker Mask and Interpretive Prompts are Language-Action Video Learners](https://arxiv.org/pdf/2502.03549). **Jingyi Yang**<sup>*</sup>, Zitong Yu<sup>*</sup>, Xiuming Ni, Jia He, Hui Li<sup>†</sup>
 
-- <span style="background-color: #003366; color: white; padding: 1px 4px; font-size: 12px;">``IEEE TIFS``</span> [G<sup>2</sup>V<sup>2</sup>former: Graph Guided Video Vision Transformer for Face Anti-Spoofing](https://arxiv.org/abs/2408.07675). **Jingyi Yang**, Zitong Yu<sup>†</sup>, Jia He, Xiuming Ni, Liepiao Zhang, Hui Li<sup>†</sup>, Xiaochun Cao
-
-#### Multi-Modal Learning & Domain Generalization for Face Anti-spoofing
 - <span style="background-color: #003366; color: white; padding: 1px 4px; font-size: 12px;">``ICCV 2025``</span> [DADM: Dual Alignment of Domain Modality for Face Anti-Spoofing](https://arxiv.org/pdf/2503.00429). **Jingyi Yang**<sup>*</sup>, Xun Lin<sup>*</sup>, Zitong Yu<sup>†</sup>, Liepiao Zhang, Xin Liu, Hui Li, Xiaochen Yuan, Xiaochun Cao
+
+- <span style="background-color: #003366; color: white; padding: 1px 4px; font-size: 12px;">``IEEE TIFS``</span> [G<sup>2</sup>V<sup>2</sup>former: Graph Guided Video Vision Transformer for Face Anti-Spoofing](https://arxiv.org/abs/2408.07675). **Jingyi Yang**, Zitong Yu<sup>†</sup>, Jia He, Xiuming Ni, Liepiao Zhang, Hui Li<sup>†</sup>, Xiaochun Cao
 
 - <span style="background-color: #003366; color: white; padding: 1px 4px; font-size: 12px;">``ECAI 2024 Oral``</span> [Generalized Face Anti-spoofing via Finer Domain Partition and Disentangling Liveness-irrelevant Factors](https://arxiv.org/abs/2407.08243). **Jingyi Yang**, Zitong Yu, Xiuming Ni, Jia He, Hui Li<sup>†</sup>
 
