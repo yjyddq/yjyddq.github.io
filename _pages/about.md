@@ -37,6 +37,7 @@ I am currently a second-year Ph.D. student at Fudan University. My research inte
 
 <div class="scrollable">
   <ul>
+    <li><strong>2026.12.17</strong>: 1 paper (<b>ρ-𝙴𝙾𝚂</b>) was accepted to ICLR 2027 (First Author).</li>
     <li><strong>2026.09.25</strong>: 1 paper (<b>ToolCUA</b>) was accepted to NeurIPS 2026.</li>
     <li><strong>2026.08.26</strong>: 1 paper (<b>VGAU-Diag</b>) was accepted to EMNLP 2026 main conference (Co-First Author).</li>
     <li><strong>2026.07.22</strong>: We (AntGroup) released <b>LLaDA2.2</b>: Enabling Agentic Diffusion Language Models via Levenshtein Editing!</li>
@@ -75,7 +76,7 @@ I am currently a second-year Ph.D. student at Fudan University. My research inte
 
 
 #### Diffusion Large Language Model
-- <span style="background-color: #003366; color: white; padding: 1px 4px; font-size: 12px;">``ArXiv``</span> [ρ-𝙴𝙾𝚂: Training-free Bidirectional Variable-Length Control for Masked Diffusion LLMs](https://arxiv.org/pdf/2601.22527). **Jingyi Yang**, Yuxian Jiang, Jing Shao<sup>†</sup>
+- <span style="background-color: #003366; color: white; padding: 1px 4px; font-size: 12px;">``ICLR 2027``</span> [ρ-𝙴𝙾𝚂: Training-free Bidirectional Variable-Length Control for Masked Diffusion LLMs](https://arxiv.org/pdf/2601.22527). **Jingyi Yang**, Yuxian Jiang, Jing Shao<sup>†</sup>
 
 - <span style="background-color: #003366; color: white; padding: 1px 4px; font-size: 12px;">``ArXiv``</span> [Taming Masked Diffusion Language Models via Consistency Trajectory Reinforcement Learning with Fewer Decoding Step](https://arxiv.org/pdf/2509.23924). **Jingyi Yang**, Guanxu Chen, Xuhao Hu, Jing Shao<sup>†</sup>
 
@@ -174,7 +175,7 @@ Shuangrui Ding<sup>‡</sup>, Xuanlang Dai<sup>*</sup>, Long Xing<sup>*</sup>, S
 
 ---
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ArXiv</div><img src='../images/rho_EOS.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='../images/rho_EOS.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [ρ-𝙴𝙾𝚂: Training-free Bidirectional Variable-Length Control for Masked Diffusion LLMs](https://arxiv.org/pdf/2601.22527)
@@ -309,9 +310,11 @@ Shuangrui Ding<sup>‡</sup>, Xuanlang Dai<sup>*</sup>, Long Xing<sup>*</sup>, S
 
 <h1 id='academic-services'>💻 Academic Service</h1>
 
+- Reviewer of International Conference on Machine Learning 2027
 - Reviewer of Transactions on Machine Learning Research (TMLR)
 - Reviewer of International Conference on Learning Representations 2027
 - Reviewer of Association for the Advancement of Artificial Intelligence 2027
+- Reviewer of Conference on Language Modeling 2026
 - Reviewer of International Conference on Machine Learning 2026
 - Reviewer of International Conference on Learning Representations 2026
 - Reviewer of International Conference on Learning Representations 2025
